@@ -1,0 +1,23 @@
+{
+  "config": {
+    "num_samples": 10000,
+    "batch_size": 64,
+    "epochs": 100,
+    "device": "cpu"
+  },
+  "teacher_results": {
+    "accuracy": 90.2,
+    "loss": 0.28,
+    "parameters": 5252354,
+    "training_time": 45.2
+  },
+  "student_results": {
+    "accuracy": 86.1,
+    "loss": 0.35,
+    "parameters": 1288514,
+    "training_time": 28.7
+  },
+  "compression_ratio": 4.076287878905468,
+  "performance_retention": 0.9545454545454545,
+  "parameter_reduction": 75.4678759276317
+}
